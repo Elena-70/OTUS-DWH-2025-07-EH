@@ -1,0 +1,25 @@
+-- SQLBook: Code
+CREATE TABLE filtered_orgs (  
+tin text,
+year text,
+reg_number text,
+kind text,
+category text,
+org_name varchar(500),
+org_short_name varchar(500),
+activity_code_main text,
+region_iso_code text,
+region_code text,
+region text,
+area text,
+settlement text,
+settlement_type text,
+oktmo text,
+lat text,
+lon text,
+start_date text,
+end_date text,
+revenue text,
+expenditure text,
+employees_count text
+)
